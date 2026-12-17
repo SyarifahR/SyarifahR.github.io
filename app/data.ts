@@ -1,0 +1,125 @@
+export const profile = {
+  name: "Syarifah Radzi",
+  role: "Web & Mobile App Developer",
+  email: "norsyarifah.work@gmail.com",
+  whatsapp: "https://wa.link/un14s9",
+  linkedin: "https://www.linkedin.com/in/syarifahradzi",
+  github: "https://github.com/SyarifahR",
+};
+
+export type Project = {
+  name: string;
+  about: string;
+  sector: string;
+  image: string;
+  url?: string;
+};
+
+export const websites: Project[] = [
+  { name: "Rozlinah Othman", about: "Financial coach, with interactive calculators", sector: "Finance", image: "rozlinah", url: "https://rozlinah.com/" },
+  { name: "Klinik Pertama", about: "Clinic group in Kuala Lumpur", sector: "Healthcare", image: "pertama", url: "https://klinikpertama.my/" },
+  { name: "Zahra MH Resources", about: "Mechanical and electrical contractor, Seremban", sector: "Contractor", image: "zahra", url: "https://zahramh.com.my/" },
+  { name: "Klinik Ivorymedic", about: "24-hour clinic in Kuantan", sector: "Healthcare", image: "ivorymedic", url: "https://klinikivorymedic.com/" },
+  { name: "BYOND Corporate", about: "Company registration, accounting and tax", sector: "Corporate", image: "byond", url: "https://byondcorp.my/" },
+  { name: "SKR Properties", about: "Homes for sale across Malaysia", sector: "Property", image: "skr", url: "https://skrproperties.my/" },
+  { name: "Klinik Al-Biruni", about: "General clinic in Sungai Petani", sector: "Healthcare", image: "albiruni", url: "https://klinikalbiruni.com/" },
+  { name: "Medina Smart Foods", about: "Palm-based coconut milk for homes and chefs", sector: "F&B", image: "medina", url: "https://wordpress-1594153-6243289.cloudwaysapps.com/" },
+];
+
+export const landingPages: Project[] = [
+  { name: "Breeze at Lake Ville", about: "Garden wedding venue in Ipoh", sector: "Events", image: "ipoh", url: "https://ipohgardenwedding.com/" },
+  { name: "Hafiz Car Rental", about: "Airport car rental in Senai, Johor", sector: "Automotive", image: "hafiz", url: "https://www.hafizcarental.com/" },
+  { name: "MIC Home Appliances", about: "CUCKOO and MOVON authorised seller", sector: "Retail", image: "cuckoo", url: "https://cuckoodeal.com.my/" },
+  { name: "Al-Biruni Wound Clinic", about: "Wound treatment and dressing", sector: "Healthcare", image: "wound", url: "https://klinikalbiruni.com/wound-clinic/" },
+  { name: "Carexera DISC", about: "Children's personality test kit", sector: "Retail", image: "carexera", url: "https://shop.carexera.com/" },
+  { name: "CMA Malaysia", about: "Management accountant programme", sector: "Education", image: "cma", url: "https://cmamalaysia.org/" },
+  { name: "Rent Scaffolding", about: "Scaffolding rental and installation", sector: "Contractor", image: "scaffolding", url: "https://rentscaffolding.com.my/" },
+  { name: "CoverLah.my", about: "Zurich Takaful protection plans", sector: "Insurance", image: "coverlah", url: "https://coverlah.my/" },
+  { name: "Dream Automotive", about: "Mobile car wash and detailing, Kedah and Penang", sector: "Automotive", image: "dream", url: "https://dreamautomative.com/" },
+  { name: "Sambung IPMA", about: "KPTM and UPTM college admissions", sector: "Education", image: "ipma", url: "https://sambungipma.com/" },
+  { name: "D Riz Laundry", about: "Self and full-service laundry, Alor Setar", sector: "Services", image: "driz", url: "https://drizlaundry.my/" },
+  { name: "AIA Takaful Agent", about: "Medical card, hibah and critical illness cover", sector: "Insurance", image: "aia", url: "https://takafulaianaqia.com/" },
+  { name: "Mujahid's Car Rental", about: "Family cars in Kuala Lumpur and Selangor", sector: "Automotive", image: "mujahid", url: "https://kl.mujahidcarrental.my/" },
+  { name: "Zahra Air Conditioning", about: "Aircond installation and servicing", sector: "Contractor", image: "aircond", url: "https://zahramh.com.my/aircond-gads/" },
+  { name: "Zahra Fire Safety", about: "Fire extinguisher supply and renewal", sector: "Contractor", image: "pemadam", url: "https://zahramh.com.my/pemadam-api-gads/" },
+];
+
+export const hongKong: Project[] = [
+  { name: "Keychain Innovation", about: "Healthcare technology company, in English and Chinese", sector: "Technology", image: "keychain", url: "https://www.keychaininnov.com/" },
+  { name: "Brain & Mental Health Conference 2024", about: "International event for Hong Kong Shue Yan University", sector: "Education", image: "brain" },
+  { name: "Phantom Triangle", about: "Company profile with a demo booking calendar", sector: "Technology", image: "phantom" },
+  { name: "PHRsync", about: "Outpatient solutions, with an online shop", sector: "Healthcare", image: "phrsync" },
+];
+
+export const featured = [
+  { name: "Mujahid's Car Rental", about: "Family car rental landing page", image: "mujahid-tall", url: "https://kl.mujahidcarrental.my/", tags: ["Landing page", "Automotive"] },
+  { name: "MIC Home Appliances", about: "CUCKOO and MOVON catalogue", image: "cuckoo-tall", url: "https://cuckoodeal.com.my/", tags: ["Landing page", "Retail"] },
+  { name: "Zahra Fire Safety", about: "Fire extinguisher supply and renewal", image: "pemadam-tall", url: "https://zahramh.com.my/pemadam-api-gads/", tags: ["Landing page", "Contractor"] },
+  { name: "Al-Biruni Wound Clinic", about: "Wound treatment landing page", image: "wound-tall", url: "https://klinikalbiruni.com/wound-clinic/", tags: ["Landing page", "Healthcare"] },
+  { name: "D Riz Laundry", about: "Self and full-service laundry", image: "driz-tall", url: "https://drizlaundry.my/", tags: ["Landing page", "Services"] },
+  { name: "Klinik Pertama", about: "Clinic group website", image: "pertama-tall", url: "https://klinikpertama.my/", tags: ["Website", "Healthcare"] },
+];
+
+export const apps = [
+  {
+    name: "BP Scanner App",
+    stack: "Flutter, Dart, Bluetooth LE",
+    about:
+      "A mobile prototype that pairs with a blood pressure monitor over Bluetooth, shows the reading against a guide table, and keeps a history you can sort. My team later built on it for remote patient monitoring.",
+    images: ["bp-home", "bp-reading", "bp-data"],
+    demo: "https://www.figma.com/proto/KyljQxuyH1wGauJuE74HWd/Mobile-Apps?t=YpdBpCN48sjz3oj2-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&node-id=1-194",
+  },
+  {
+    name: "Form Builder",
+    stack: "Next.js, React, Ant Design",
+    about:
+      "Clinics build their own patient forms by dragging fields into place, then fill them in and review every submission in one table.",
+    images: ["form"],
+    demo: "https://www.figma.com/proto/c10x9jFiHsES1gpYhPI792/Websites?node-id=3-4&p=f&t=UWBg6S4oUoyuvIWq-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A4",
+  },
+  {
+    name: "Interactive Map",
+    stack: "React, OBJ and MTL models",
+    about:
+      "A 2.5D floor plan viewer. Load a building model, zoom and pan around it, and jump straight to a marked room.",
+    images: ["map"],
+  },
+];
+
+export const steps = [
+  { step: "Discover", text: "Understanding your goals, customers and market." },
+  { step: "Design", text: "Planning the layout and look, for phones first." },
+  { step: "Build", text: "Developing in WordPress, Next.js or Flutter." },
+  { step: "Launch", text: "Setting up the domain, hosting and email." },
+  { step: "Measure", text: "Tracking visits and leads, then improving." },
+];
+
+export const tools = ["WordPress", "Next.js", "React", "Flutter", "Figma", "Google Ads", "Analytics", "Tag Manager"];
+export const moreTools = "Breakdance, Elementor, WooCommerce, PHP, Python, SQL, Apps Script, Cloudways, Meta and TikTok Ads";
+
+export const experience = [
+  {
+    text: "Delivered 8 websites and 15 landing pages, plus lead automation that shares WhatsApp enquiries between sales staff and tracks which ad each one came from.",
+    company: "OptimyzeData Digital Marketing",
+    role: "Web Developer & CRO",
+    when: "Mar 2025 to now",
+  },
+  {
+    text: "Built Flutter app prototypes with blood pressure monitoring and video calls, web app features in Next.js, and WordPress sites for Hong Kong and China.",
+    company: "Primary Priority Technology",
+    role: "Programmer",
+    when: "Aug 2022 to Mar 2025",
+  },
+  {
+    text: "Led an IoT prototype that tracks temperature and humidity in real time with a Raspberry Pi, and presented it to clients.",
+    company: "Automated Design Xpress",
+    role: "Software Engineer",
+    when: "Feb 2022 to Jul 2022",
+  },
+];
+
+export const education = [
+  { title: "BSc Computational Physics", place: "International Islamic University Malaysia" },
+  { title: "Data Science and Analytics", place: "Professional Certificate, Veritas University College" },
+  { title: "Digitalization and Smart Manufacturing", place: "MyRAS Certificate, MySTEP Program by Britay Asia" },
+];
