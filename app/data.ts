@@ -7,6 +7,8 @@ export const profile = {
   github: "https://github.com/SyarifahR",
 };
 
+export const copyright = "© 2026 Syarifah Radzi. All rights reserved.";
+
 export type Project = {
   name: string;
   about: string;

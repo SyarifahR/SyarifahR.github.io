@@ -5,7 +5,7 @@ import Preview from "./components/Preview";
 import Rail from "./components/Rail";
 import Title from "./components/Title";
 import ToolIcon from "./components/ToolIcon";
-import { education, experience, featured, moreTools, profile, steps, tools } from "./data";
+import { copyright, education, experience, featured, moreTools, profile, steps, tools } from "./data";
 
 const external = { target: "_blank", rel: "noopener noreferrer" };
 const two = (n: number) => String(n).padStart(2, "0");
@@ -185,7 +185,10 @@ export default function Home() {
             </section>
 
             <footer>
-              Thank you for visiting <Spark />
+              <span className="thanks">
+                Thank you for visiting <Spark />
+              </span>
+              <small>{copyright}</small>
             </footer>
           </div>
         </div>

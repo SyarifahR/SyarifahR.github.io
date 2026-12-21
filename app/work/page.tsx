@@ -4,7 +4,7 @@ import Header from "../components/Header";
 import { Spark, WhatsApp } from "../components/Icons";
 import Showcase from "../components/Showcase";
 import Title from "../components/Title";
-import { profile } from "../data";
+import { copyright, profile } from "../data";
 
 export const metadata: Metadata = { title: "Projects | Syarifah Radzi" };
 
@@ -31,7 +31,10 @@ export default function Work() {
               </a>
             </section>
             <footer>
-              Thank you for visiting <Spark />
+              <span className="thanks">
+                Thank you for visiting <Spark />
+              </span>
+              <small>{copyright}</small>
             </footer>
           </div>
         </div>

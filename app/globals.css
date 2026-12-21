@@ -187,7 +187,9 @@ em { display: block; text-transform: none; font: 400 clamp(2rem, 3.6vw, 3.2rem)/
 .reach li > svg { color: var(--gold); }
 .reach a { overflow-wrap: anywhere; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 0.3em; }
 .reach a:hover { color: var(--gold); }
-footer { display: flex; justify-content: center; align-items: center; gap: 0.8rem; padding: 0.95rem var(--pad); background: linear-gradient(90deg, var(--wine), #3d101b); color: var(--white); text-transform: uppercase; letter-spacing: 0.06em; font-size: var(--sm); }
+footer { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.35rem 1.6rem; text-align: center; padding: 0.95rem var(--pad); background: linear-gradient(90deg, var(--wine), #3d101b); color: var(--white); text-transform: uppercase; letter-spacing: 0.06em; font-size: var(--sm); }
+footer .thanks { display: inline-flex; align-items: center; gap: 0.8rem; }
+footer small { text-transform: none; letter-spacing: 0; font-size: inherit; }
 .stage::after { content: ""; display: block; height: 3rem; }
 
 .work > .title { display: block; width: var(--wide); margin: 0 auto 1.75rem; padding-top: 1.4rem; aspect-ratio: 5.4; }
