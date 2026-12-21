@@ -276,6 +276,7 @@ footer small { text-transform: none; letter-spacing: 0; font-size: inherit; }
   .flower-right { top: -5rem; translate: 70% 0; }
   .flower-left { top: 14rem; }
   .work > .title { aspect-ratio: 3; }
+  .stage::after { height: 6rem; }
 }
 @media (max-width: 800px) {
   .bar .role { display: none; }
