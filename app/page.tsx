@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { asset } from "./asset";
 import { Arrow, Code, Globe, LinkedIn, Mail, Pin, Spark, WhatsApp } from "./components/Icons";
 import Header from "./components/Header";
@@ -6,6 +7,8 @@ import Rail from "./components/Rail";
 import Title from "./components/Title";
 import ToolIcon from "./components/ToolIcon";
 import { copyright, education, experience, featured, moreTools, profile, steps, tools } from "./data";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 const external = { target: "_blank", rel: "noopener noreferrer" };
 const two = (n: number) => String(n).padStart(2, "0");

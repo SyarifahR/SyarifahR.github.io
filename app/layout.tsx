@@ -14,6 +14,7 @@ const description =
   "Portfolio of Syarifah Radzi, a web and mobile app developer in Kuala Lumpur. Websites, landing pages and app prototypes built with WordPress, Next.js and Flutter.";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://portfolio.norsyarifah.my"),
   title,
   description,
   openGraph: { title, description, type: "website", locale: "en_MY" },

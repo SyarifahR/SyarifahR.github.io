@@ -6,7 +6,10 @@ import Showcase from "../components/Showcase";
 import Title from "../components/Title";
 import { copyright, profile } from "../data";
 
-export const metadata: Metadata = { title: "Projects | Syarifah Radzi" };
+export const metadata: Metadata = {
+  title: "Projects | Syarifah Radzi",
+  alternates: { canonical: "/work/" },
+};
 
 export default function Work() {
   return (
