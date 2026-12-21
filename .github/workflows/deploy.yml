@@ -1,8 +1,9 @@
-name: Deploy to GitHub Pages
+name: Forward GitHub Pages to portfolio.norsyarifah.my
 
 on:
   push:
     branches: [main]
+    paths: ["forward/**", ".github/workflows/deploy.yml"]
   workflow_dispatch:
 
 permissions:
@@ -22,19 +23,9 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 24
-          cache: npm
-      - id: pages
-        uses: actions/configure-pages@v5
-      - run: npm ci
-      - run: npm run build
-        env:
-          PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}
-          NEXT_TELEMETRY_DISABLED: 1
+      - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: out
+          path: forward
       - id: deployment
         uses: actions/deploy-pages@v4
