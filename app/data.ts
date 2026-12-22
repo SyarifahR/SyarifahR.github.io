@@ -62,7 +62,48 @@ export const featured = [
   { name: "Klinik Pertama", about: "Clinic group website", image: "pertama-tall", url: "https://klinikpertama.my/", tags: ["Website", "Healthcare"] },
 ];
 
-export const apps = [
+export type App = {
+  name: string;
+  stack: string;
+  about: string;
+  images: string[];
+  web?: string;
+  code?: string;
+  demo?: string;
+  android?: boolean;
+};
+
+export const apps: App[] = [
+  {
+    name: "Planner",
+    stack: "React Native, Expo, TypeScript",
+    about:
+      "A personal planner for tasks, appointments, habits, to-dos and money. It sends phone reminders, reads receipts from a photo and works offline with no account.",
+    images: ["planner-today", "planner-calendar", "planner-money"],
+    web: "https://planner.norsyarifah.my",
+    code: "https://github.com/SyarifahR/planner-app",
+    android: true,
+  },
+  {
+    name: "KitaDesk360",
+    stack: "React Native, Expo, Firebase",
+    about:
+      "A shared workspace for sales teams: calendar, appointments, meetings, tasks and dashboards, with roles, live updates and phone reminders. Try the demo team without an account.",
+    images: ["kita-home", "kita-calendar", "kita-team"],
+    web: "https://kitadesk360.norsyarifah.my",
+    code: "https://github.com/SyarifahR/kitadesk360",
+    android: true,
+  },
+  {
+    name: "Work Style Quizzes",
+    stack: "Flutter, Dart, Firebase",
+    about:
+      "DISC and personality type quizzes that turn each result into a chart with practical work tips, kept in a history and saved as an image.",
+    images: ["disc-home", "disc-question", "disc-result"],
+    web: "https://disc.norsyarifah.my",
+    code: "https://github.com/SyarifahR/disc-app",
+    android: true,
+  },
   {
     name: "BP Scanner App",
     stack: "Flutter, Dart, Bluetooth LE",

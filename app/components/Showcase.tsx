@@ -1,9 +1,8 @@
 "use client";
 
 import { useRef, useState } from "react";
-import { asset } from "../asset";
 import { apps, hongKong, landingPages, websites, type Project } from "../data";
-import { Arrow } from "./Icons";
+import AppCard from "./AppCard";
 import Preview from "./Preview";
 import Rail from "./Rail";
 
@@ -15,8 +14,8 @@ const groups: { title: string; items: Project[] }[] = [
 ];
 const filters = [
   { title: "All", count: groups.reduce((n, g) => n + g.items.length, apps.length) },
-  ...groups.map((g) => ({ title: g.title, count: g.items.length })),
   { title: "Apps", count: apps.length },
+  ...groups.map((g) => ({ title: g.title, count: g.items.length })),
 ];
 
 export default function Showcase() {
@@ -44,6 +43,16 @@ export default function Showcase() {
         ))}
       </div>
 
+      {shown("Apps") && (
+        <section>
+          <Rail title="Apps and prototypes">
+            {apps.map((a) => (
+              <AppCard key={a.name} app={a} />
+            ))}
+          </Rail>
+        </section>
+      )}
+
       {groups
         .filter((g) => shown(g.title))
         .map((g) => (
@@ -67,30 +76,6 @@ export default function Showcase() {
             </Rail>
           </section>
         ))}
-
-      {shown("Apps") && (
-        <section>
-          <Rail title="Apps and prototypes">
-            {apps.map((a) => (
-              <li key={a.name} className="card app">
-                <div className={a.images.length > 1 ? "phones" : "shot"}>
-                  {a.images.map((src) => (
-                    <img key={src} src={asset(`/work/${src}.webp`)} alt={`${a.name} screen`} loading="lazy" />
-                  ))}
-                </div>
-                <h3>{a.name}</h3>
-                <p className="mono">{a.stack}</p>
-                <p>{a.about}</p>
-                {a.demo && (
-                  <a className="more" href={a.demo} {...external}>
-                    Open the demo <Arrow />
-                  </a>
-                )}
-              </li>
-            ))}
-          </Rail>
-        </section>
-      )}
     </>
   );
 }

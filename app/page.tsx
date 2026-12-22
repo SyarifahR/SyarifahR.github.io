@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import { asset } from "./asset";
 import { Arrow, Code, Globe, LinkedIn, Mail, Pin, Spark, WhatsApp } from "./components/Icons";
 import Header from "./components/Header";
+import AppCard from "./components/AppCard";
 import Preview from "./components/Preview";
 import Rail from "./components/Rail";
 import Title from "./components/Title";
 import ToolIcon from "./components/ToolIcon";
-import { copyright, education, experience, featured, moreTools, profile, steps, tools } from "./data";
+import { apps, copyright, education, experience, featured, moreTools, profile, steps, tools } from "./data";
 
 export const metadata: Metadata = { alternates: { canonical: "/" } };
 
@@ -83,6 +84,23 @@ export default function Home() {
                     </a>
                   </li>
                 ))}
+              </Rail>
+            </section>
+
+            <section id="apps">
+              <Rail
+                title="Mobile apps"
+                action={
+                  <a className="more" href={asset("/work/")}>
+                    View all projects <Arrow />
+                  </a>
+                }
+              >
+                {apps
+                  .filter((a) => a.web)
+                  .map((a) => (
+                    <AppCard key={a.name} app={a} />
+                  ))}
               </Rail>
             </section>
 
