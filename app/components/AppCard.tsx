@@ -1,5 +1,5 @@
-import { asset } from "../asset";
 import type { App } from "../data";
+import AppPreview from "./AppPreview";
 import { Arrow } from "./Icons";
 
 const external = { target: "_blank", rel: "noopener noreferrer" };
@@ -7,11 +7,7 @@ const external = { target: "_blank", rel: "noopener noreferrer" };
 export default function AppCard({ app }: { app: App }) {
   return (
     <li className="card app">
-      <div className={app.images.length > 1 ? "phones" : "shot"}>
-        {app.images.map((src) => (
-          <img key={src} src={asset(`/work/${src}.webp`)} alt={`${app.name} screen`} loading="lazy" />
-        ))}
-      </div>
+      <AppPreview app={app} />
       <h3>{app.name}</h3>
       <p className="mono">{app.stack}</p>
       <p>{app.about}</p>
