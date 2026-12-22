@@ -18,32 +18,32 @@ export type Project = {
 };
 
 export const websites: Project[] = [
-  { name: "Rozlinah Othman", about: "Financial coach, with interactive calculators", sector: "Finance", image: "rozlinah", url: "https://rozlinah.com/" },
-  { name: "Klinik Pertama", about: "Clinic group in Kuala Lumpur", sector: "Healthcare", image: "pertama", url: "https://klinikpertama.my/" },
   { name: "Zahra MH Resources", about: "Mechanical and electrical contractor, Seremban", sector: "Contractor", image: "zahra", url: "https://zahramh.com.my/" },
-  { name: "Klinik Ivorymedic", about: "24-hour clinic in Kuantan", sector: "Healthcare", image: "ivorymedic", url: "https://klinikivorymedic.com/" },
+  { name: "Klinik Al-Biruni", about: "General clinic in Sungai Petani", sector: "Healthcare", image: "albiruni", url: "https://klinikalbiruni.com/" },
+  { name: "Klinik Pertama", about: "Clinic group in Kuala Lumpur", sector: "Healthcare", image: "pertama", url: "https://klinikpertama.my/" },
   { name: "BYOND Corporate", about: "Company registration, accounting and tax", sector: "Corporate", image: "byond", url: "https://byondcorp.my/" },
   { name: "SKR Properties", about: "Homes for sale across Malaysia", sector: "Property", image: "skr", url: "https://skrproperties.my/" },
-  { name: "Klinik Al-Biruni", about: "General clinic in Sungai Petani", sector: "Healthcare", image: "albiruni", url: "https://klinikalbiruni.com/" },
-  { name: "Medina Smart Foods", about: "Palm-based coconut milk for homes and chefs", sector: "F&B", image: "medina", url: "https://wordpress-1594153-6243289.cloudwaysapps.com/" },
+  { name: "Klinik Ivorymedic", about: "24-hour clinic in Kuantan", sector: "Healthcare", image: "ivorymedic", url: "https://klinikivorymedic.com/" },
+  { name: "Rozlinah Othman", about: "Financial coach, with interactive calculators", sector: "Finance", image: "rozlinah", url: "https://rozlinah.com/" },
 ];
 
 export const landingPages: Project[] = [
-  { name: "Breeze at Lake Ville", about: "Garden wedding venue in Ipoh", sector: "Events", image: "ipoh", url: "https://ipohgardenwedding.com/" },
-  { name: "Hafiz Car Rental", about: "Airport car rental in Senai, Johor", sector: "Automotive", image: "hafiz", url: "https://www.hafizcarental.com/hafiz-car-rental-old/" },
+  { name: "Mujahid's Car Rental", about: "Family cars in Kuala Lumpur and Selangor", sector: "Automotive", image: "mujahid", url: "https://kl.mujahidcarrental.my/" },
+  { name: "Zahra Fire Safety", about: "Fire extinguisher supply and renewal", sector: "Contractor", image: "pemadam", url: "https://zahramh.com.my/pemadam-api-gads/" },
   { name: "MIC Home Appliances", about: "CUCKOO and MOVON authorised seller", sector: "Retail", image: "cuckoo", url: "https://cuckoodeal.com.my/" },
   { name: "Al-Biruni Wound Clinic", about: "Wound treatment and dressing", sector: "Healthcare", image: "wound", url: "https://klinikalbiruni.com/wound-clinic/" },
-  { name: "Carexera DISC", about: "Children's personality test kit", sector: "Retail", image: "carexera", url: "https://shop.carexera.com/" },
-  { name: "CMA Malaysia", about: "Management accountant programme", sector: "Education", image: "cma", url: "https://cmamalaysia.org/" },
-  { name: "Rent Scaffolding", about: "Scaffolding rental and installation", sector: "Contractor", image: "scaffolding", url: "https://rentscaffolding.com.my/" },
+  { name: "Hafiz Car Rental", about: "Airport car rental in Senai, Johor", sector: "Automotive", image: "hafiz", url: "https://www.hafizcarental.com/hafiz-car-rental-old/" },
+  { name: "D Riz Laundry", about: "Self and full-service laundry, Alor Setar", sector: "Services", image: "driz", url: "https://drizlaundry.my/" },
+  { name: "Medina Smart Foods", about: "Palm-based coconut milk for homes and chefs", sector: "F&B", image: "medina", url: "https://wordpress-1594153-6243289.cloudwaysapps.com/" },
+  { name: "AIA Takaful Agent", about: "Medical card, hibah and critical illness cover", sector: "Insurance", image: "aia", url: "https://takafulaianaqia.com/" },
+  { name: "Breeze at Lake Ville", about: "Garden wedding venue in Ipoh", sector: "Events", image: "ipoh", url: "https://ipohgardenwedding.com/" },
   { name: "CoverLah.my", about: "Zurich Takaful protection plans", sector: "Insurance", image: "coverlah", url: "https://coverlah.my/" },
+  { name: "Carexera DISC", about: "Children's personality test kit", sector: "Retail", image: "carexera", url: "https://shop.carexera.com/" },
   { name: "Dream Automotive", about: "Mobile car wash and detailing, Kedah and Penang", sector: "Automotive", image: "dream", url: "https://dreamautomative.com/" },
   { name: "Sambung IPMA", about: "KPTM and UPTM college admissions", sector: "Education", image: "ipma", url: "https://sambungipma.com/" },
-  { name: "D Riz Laundry", about: "Self and full-service laundry, Alor Setar", sector: "Services", image: "driz", url: "https://drizlaundry.my/" },
-  { name: "AIA Takaful Agent", about: "Medical card, hibah and critical illness cover", sector: "Insurance", image: "aia", url: "https://takafulaianaqia.com/" },
-  { name: "Mujahid's Car Rental", about: "Family cars in Kuala Lumpur and Selangor", sector: "Automotive", image: "mujahid", url: "https://kl.mujahidcarrental.my/" },
   { name: "Zahra Air Conditioning", about: "Aircond installation and servicing", sector: "Contractor", image: "aircond", url: "https://zahramh.com.my/aircond-gads/" },
-  { name: "Zahra Fire Safety", about: "Fire extinguisher supply and renewal", sector: "Contractor", image: "pemadam", url: "https://zahramh.com.my/pemadam-api-gads/" },
+  { name: "CMA Malaysia", about: "Management accountant programme", sector: "Education", image: "cma", url: "https://cmamalaysia.org/" },
+  { name: "Rent Scaffolding", about: "Scaffolding rental and installation", sector: "Contractor", image: "scaffolding", url: "https://rentscaffolding.com.my/" },
 ];
 
 export const hongKong: Project[] = [
