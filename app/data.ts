@@ -30,7 +30,7 @@ export const websites: Project[] = [
 
 export const landingPages: Project[] = [
   { name: "Breeze at Lake Ville", about: "Garden wedding venue in Ipoh", sector: "Events", image: "ipoh", url: "https://ipohgardenwedding.com/" },
-  { name: "Hafiz Car Rental", about: "Airport car rental in Senai, Johor", sector: "Automotive", image: "hafiz", url: "https://www.hafizcarental.com/" },
+  { name: "Hafiz Car Rental", about: "Airport car rental in Senai, Johor", sector: "Automotive", image: "hafiz", url: "https://www.hafizcarental.com/hafiz-car-rental-old/" },
   { name: "MIC Home Appliances", about: "CUCKOO and MOVON authorised seller", sector: "Retail", image: "cuckoo", url: "https://cuckoodeal.com.my/" },
   { name: "Al-Biruni Wound Clinic", about: "Wound treatment and dressing", sector: "Healthcare", image: "wound", url: "https://klinikalbiruni.com/wound-clinic/" },
   { name: "Carexera DISC", about: "Children's personality test kit", sector: "Retail", image: "carexera", url: "https://shop.carexera.com/" },
