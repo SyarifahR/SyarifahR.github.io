@@ -138,7 +138,7 @@ export const moreTools = "Breakdance, Elementor, WooCommerce, PHP, Python, SQL, 
 
 export const experience = [
   {
-    text: "Delivered 8 websites and 15 landing pages, plus lead automation that shares WhatsApp enquiries between sales staff and tracks which ad each one came from.",
+    text: "Delivered 30+ websites and landing pages, plus lead automation that shares WhatsApp enquiries between sales staff and tracks which ad each one came from.",
     company: "OptimyzeData Digital Marketing",
     role: "Web Developer & CRO",
     when: "Mar 2025 to now",
