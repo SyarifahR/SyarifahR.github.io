@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { IM_Fell_English_SC, Rubik, Rubik_Vinyl, Urbanist } from "next/font/google";
 import { WhatsApp } from "./components/Icons";
+import ImageGuard from "./components/ImageGuard";
 import { profile } from "./data";
 import "./globals.css";
 
@@ -27,6 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={`${body.variable} ${label.variable} ${serif.variable} ${accent.variable}`}>
       <body>
         {children}
+        <ImageGuard />
         <a className="float" href={profile.whatsapp} target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
           <WhatsApp />
         </a>
