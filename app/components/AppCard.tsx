@@ -21,11 +21,6 @@ export default function AppCard({ app }: { app: App }) {
             Live demo <Arrow />
           </a>
         )}
-        {app.code && (
-          <a className="more" href={app.code} aria-label={`${app.name} code on GitHub`} {...external}>
-            Code <Arrow />
-          </a>
-        )}
         {app.demo && (
           <a className="more" href={app.demo} {...external}>
             Open the demo <Arrow />
