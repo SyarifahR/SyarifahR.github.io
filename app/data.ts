@@ -128,19 +128,19 @@ export const apps: App[] = [
 export const steps = [
   { step: "Discover", text: "Understanding your goals, customers and market." },
   { step: "Design", text: "Planning the layout and look, for phones first." },
-  { step: "Build", text: "Developing in WordPress, Next.js or Flutter." },
+  { step: "Build", text: "Developing in WordPress, Next.js, React Native or Flutter." },
   { step: "Launch", text: "Setting up the domain, hosting and email." },
   { step: "Measure", text: "Tracking visits and leads, then improving." },
 ];
 
-export const tools = ["WordPress", "Next.js", "React", "Flutter", "Figma", "Google Ads", "Analytics", "Tag Manager"];
-export const moreTools = "Breakdance, Elementor, WooCommerce, PHP, Python, SQL, Apps Script, Cloudways, Meta and TikTok Ads";
+export const tools = ["WordPress", "Next.js", "React Native", "Flutter", "Firebase", "Figma", "Google Ads", "Analytics"];
+export const moreTools = "TypeScript, React, Expo, Dart, Breakdance, Elementor, WooCommerce, PHP, Python, SQL, Apps Script, Vercel, Cloudways, Jest, Tag Manager, Meta and TikTok Ads, Claude, GitHub Copilot";
 
 export const experience = [
   {
     text: "Delivered 30+ websites and landing pages, plus lead automation that shares WhatsApp enquiries between sales staff and tracks which ad each one came from.",
     company: "OptimyzeData Digital Marketing",
-    role: "Web Developer & CRO",
+    role: "Web Developer & Digital Marketing (CRO)",
     when: "Mar 2025 to now",
   },
   {
