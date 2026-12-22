@@ -63,7 +63,7 @@ export default function Home() {
                 title="Selected projects"
                 className="projects"
                 action={
-                  <a className="more" href={asset("/work/")}>
+                  <a className="more all" href={asset("/work/")}>
                     View all projects <Arrow />
                   </a>
                 }
@@ -91,7 +91,7 @@ export default function Home() {
               <Rail
                 title="Mobile apps"
                 action={
-                  <a className="more" href={asset("/work/")}>
+                  <a className="more all" href={asset("/work/")}>
                     View all projects <Arrow />
                   </a>
                 }

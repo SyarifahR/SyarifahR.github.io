@@ -64,6 +64,9 @@ h3 { font-size: var(--md); }
 .arrow { width: 2.1rem; transition: translate 0.2s; }
 .more:hover { color: var(--gold); }
 .more:hover .arrow { translate: 0.35rem 0; }
+.more.all { min-height: 2.75rem; padding: 0.45rem 1.1rem 0.45rem 1.4rem; border-radius: 99px; background: var(--wine); border: 1px solid rgb(212 102 122 / 0.7); box-shadow: 0 0.5rem 1.4rem rgb(86 22 36 / 0.55); font-size: var(--sm); white-space: nowrap; transition: background-color 0.2s, border-color 0.2s, color 0.2s; }
+.more.all .arrow { width: 1.6rem; }
+.more.all:hover { background: var(--gold); border-color: var(--gold); color: var(--night); }
 .tags { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; }
 .tags > span { border: 1px solid var(--line); background: rgb(243 236 234 / 0.04); padding: 0.3rem 0.75rem; font-size: var(--xs); line-height: 1.4; text-transform: uppercase; color: var(--white); }
 .shot { position: relative; display: block; width: 100%; padding: 0; border: 0; overflow: hidden; border-radius: 3px; background: var(--dark); }
@@ -290,7 +293,7 @@ footer small { text-transform: none; letter-spacing: 0; font-size: inherit; }
 }
 @media (max-width: 680px) {
   #projects .rail-head, #apps .rail-head { flex-wrap: wrap; }
-  #projects .more, #apps .rail-head > .more { order: 3; flex-basis: 100%; margin: 0; padding: 0; }
+  #projects .more, #apps .rail-head > .more { order: 3; flex-basis: 100%; margin: 0.35rem 0 0; justify-content: center; }
   #projects .rail-nav, #apps .rail-nav { margin-left: auto; }
 }
 @media (max-width: 360px) {
