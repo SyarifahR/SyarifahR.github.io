@@ -113,15 +113,16 @@ function AppLightbox({ app, onClose }: { app: App; onClose: () => void }) {
 
 export default function AppPreview({ app }: { app: App }) {
   const [open, setOpen] = useState(false);
+  const thumbs = app.cover ? [app.cover] : app.images;
   return (
     <>
       <button
-        className={app.images.length > 1 ? "phones" : "shot"}
+        className={thumbs.length > 1 ? "phones" : "shot"}
         onClick={() => setOpen(true)}
         aria-label={`Preview the ${app.name} screens`}
         aria-haspopup="dialog"
       >
-        {app.images.map((src) => (
+        {thumbs.map((src) => (
           <img key={src} src={asset(`/work/${src}.webp`)} alt="" loading="lazy" />
         ))}
         <span className="shot-hint" aria-hidden="true">

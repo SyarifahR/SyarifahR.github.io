@@ -23,6 +23,7 @@ export default function AppCard({ app }: { app: App }) {
           </a>
         )}
       </div>
+      {app.note && <p className="on-request">{app.note}</p>}
       {app.android && <p className="on-request">Android app available on request</p>}
     </li>
   );

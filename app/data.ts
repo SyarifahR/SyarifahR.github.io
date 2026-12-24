@@ -67,9 +67,11 @@ export type App = {
   stack: string;
   about: string;
   images: string[];
+  cover?: string;
   web?: string;
   demo?: string;
   android?: boolean;
+  note?: string;
 };
 
 export const apps: App[] = [
@@ -99,6 +101,14 @@ export const apps: App[] = [
     images: ["disc-home", "disc-question", "disc-result"],
     web: "https://disc.norsyarifah.my",
     android: true,
+  },
+  {
+    name: "Executive Planner",
+    stack: "WordPress, PHP, JavaScript",
+    about: "A shared planner with two sides. The assistant plans the week; the boss checks the day, moves tasks and sends urgent requests. Changes sync live.",
+    images: ["exec-admin", "exec-boss", "exec-phone"],
+    cover: "exec-cover",
+    note: "Private system, in daily use. Shown with sample data.",
   },
   {
     name: "BP Scanner App",
