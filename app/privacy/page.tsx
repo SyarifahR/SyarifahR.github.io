@@ -30,7 +30,7 @@ export default function Privacy() {
               <p>I use these tools to see how people use my portfolio, so I can improve it. They use cookies, which are small files saved in your browser.</p>
               <ul>
                 <li>
-                  <b>Google Analytics</b> counts visits and shows which pages people open, what device they use and roughly where they are.
+                  <b>Google Analytics</b> counts visits and shows which pages and projects people open, what device they use and roughly where they are.
                 </li>
                 <li>
                   <b>Microsoft Clarity</b> records clicks, scrolling and mouse movement as heatmaps and session replays.

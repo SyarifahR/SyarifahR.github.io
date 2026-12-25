@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { asset } from "../asset";
 import type { App } from "../data";
+import { trackPreview } from "../track";
 
 function AppLightbox({ app, onClose }: { app: App; onClose: () => void }) {
   const dialog = useRef<HTMLDialogElement>(null);
@@ -114,11 +115,15 @@ function AppLightbox({ app, onClose }: { app: App; onClose: () => void }) {
 export default function AppPreview({ app }: { app: App }) {
   const [open, setOpen] = useState(false);
   const thumbs = app.cover ? [app.cover] : app.images;
+  const show = () => {
+    setOpen(true);
+    trackPreview(app.name, "app");
+  };
   return (
     <>
       <button
         className={thumbs.length > 1 ? "phones" : "shot"}
-        onClick={() => setOpen(true)}
+        onClick={show}
         aria-label={`Preview the ${app.name} screens`}
         aria-haspopup="dialog"
       >

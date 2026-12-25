@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { asset } from "../asset";
+import { trackPreview } from "../track";
 
 type Site = { name: string; url: string; full: string };
 
@@ -92,11 +93,15 @@ function Lightbox({ site, onClose }: { site: Site; onClose: () => void }) {
 
 export default function Preview({ name, image, url, width, height }: { name: string; image: string; url?: string; width: number; height: number }) {
   const [open, setOpen] = useState(false);
+  const show = () => {
+    setOpen(true);
+    trackPreview(name, "website");
+  };
   const img = <img src={asset(`/work/${image}.webp`)} alt={`${name} home page`} width={width} height={height} loading="lazy" />;
   if (!url) return <div className="shot">{img}</div>;
   return (
     <>
-      <button className="shot" onClick={() => setOpen(true)} aria-label={`Preview the full ${name} page`} aria-haspopup="dialog">
+      <button className="shot" onClick={show} aria-label={`Preview the full ${name} page`} aria-haspopup="dialog">
         {img}
         <span className="shot-hint" aria-hidden="true">
           Preview
