@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import { asset } from "./asset";
 import { Arrow, Code, Globe, LinkedIn, Mail, Pin, Spark, WhatsApp } from "./components/Icons";
+import Footer from "./components/Footer";
 import Header from "./components/Header";
 import AppCard from "./components/AppCard";
 import Preview from "./components/Preview";
 import Rail from "./components/Rail";
 import Title from "./components/Title";
 import ToolIcon from "./components/ToolIcon";
-import { apps, copyright, education, experience, featured, moreTools, profile, steps, tools } from "./data";
+import { apps, education, experience, featured, moreTools, profile, steps, tools } from "./data";
 
 export const metadata: Metadata = { alternates: { canonical: "/" } };
 
@@ -205,12 +206,7 @@ export default function Home() {
               </ul>
             </section>
 
-            <footer>
-              <span className="thanks">
-                Thank you for visiting <Spark />
-              </span>
-              <small>{copyright}</small>
-            </footer>
+            <Footer />
           </div>
         </div>
       </main>

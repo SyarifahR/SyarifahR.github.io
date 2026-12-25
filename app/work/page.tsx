@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import { asset } from "../asset";
+import Footer from "../components/Footer";
 import Header from "../components/Header";
 import { Spark, WhatsApp } from "../components/Icons";
 import Showcase from "../components/Showcase";
 import Title from "../components/Title";
-import { copyright, profile } from "../data";
+import { profile } from "../data";
 
 export const metadata: Metadata = {
   title: "Projects | Syarifah Radzi",
@@ -33,12 +34,7 @@ export default function Work() {
                 <WhatsApp /> Send me a message <Spark />
               </a>
             </section>
-            <footer>
-              <span className="thanks">
-                Thank you for visiting <Spark />
-              </span>
-              <small>{copyright}</small>
-            </footer>
+            <Footer />
           </div>
         </div>
       </main>

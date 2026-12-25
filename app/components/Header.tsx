@@ -2,7 +2,7 @@ import { asset } from "../asset";
 import { profile } from "../data";
 import Logo from "./Logo";
 
-export default function Header({ page }: { page: "home" | "work" }) {
+export default function Header({ page }: { page?: "home" | "work" }) {
   return (
     <header className="bar">
       <div className="bar-in">
