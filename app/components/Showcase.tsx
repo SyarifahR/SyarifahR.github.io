@@ -60,7 +60,7 @@ export default function Showcase() {
             <Rail title={g.title}>
               {g.items.map((p) => (
                 <li key={p.image} className="card">
-                  <Preview name={p.name} image={p.image} url={p.url} width={960} height={600} />
+                  <Preview name={p.name} image={p.image} url={p.url} preview={p.preview} width={960} height={600} />
                   <h3>{p.name}</h3>
                   <p>{p.about}</p>
                   <div className="card-foot">

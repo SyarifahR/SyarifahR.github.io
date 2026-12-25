@@ -4,7 +4,8 @@ import { useEffect, useRef, useState } from "react";
 import { asset } from "../asset";
 import { trackPreview } from "../track";
 
-type Site = { name: string; url: string; full: string };
+type Site = { name: string; url?: string; full: string };
+type Props = { name: string; image: string; url?: string; preview?: boolean; width: number; height: number };
 
 function Lightbox({ site, onClose }: { site: Site; onClose: () => void }) {
   const dialog = useRef<HTMLDialogElement>(null);
@@ -69,7 +70,7 @@ function Lightbox({ site, onClose }: { site: Site; onClose: () => void }) {
           onKeyDown={pause}
         >
           {state === "loading" && <p className="lightbox-note">Loading the full page&hellip;</p>}
-          {state === "failed" && <p className="lightbox-note">The preview didn&rsquo;t load. You can still visit the site below.</p>}
+          {state === "failed" && <p className="lightbox-note">The preview didn&rsquo;t load.{site.url && " You can still visit the site below."}</p>}
           <img
             src={asset(`/full/${site.full}.webp`)}
             alt={`Full home page of ${site.name}`}
@@ -82,23 +83,25 @@ function Lightbox({ site, onClose }: { site: Site; onClose: () => void }) {
           <button className="pill" onClick={toggle} disabled={state === "loading" || state === "failed"}>
             {state === "playing" ? "Pause" : state === "ended" ? "Replay" : "Play"}
           </button>
-          <a className="pill solid" href={site.url} target="_blank" rel="noopener noreferrer">
-            Visit site
-          </a>
+          {site.url && (
+            <a className="pill solid" href={site.url} target="_blank" rel="noopener noreferrer">
+              Visit site
+            </a>
+          )}
         </div>
       </div>
     </dialog>
   );
 }
 
-export default function Preview({ name, image, url, width, height }: { name: string; image: string; url?: string; width: number; height: number }) {
+export default function Preview({ name, image, url, preview = Boolean(url), width, height }: Props) {
   const [open, setOpen] = useState(false);
   const show = () => {
     setOpen(true);
     trackPreview(name, "website");
   };
   const img = <img src={asset(`/work/${image}.webp`)} alt={`${name} home page`} width={width} height={height} loading="lazy" />;
-  if (!url) return <div className="shot">{img}</div>;
+  if (!preview) return <div className="shot">{img}</div>;
   return (
     <>
       <button className="shot" onClick={show} aria-label={`Preview the full ${name} page`} aria-haspopup="dialog">

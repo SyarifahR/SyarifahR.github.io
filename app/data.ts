@@ -15,6 +15,7 @@ export type Project = {
   sector: string;
   image: string;
   url?: string;
+  preview?: boolean;
 };
 
 export const websites: Project[] = [
@@ -37,6 +38,7 @@ export const landingPages: Project[] = [
   { name: "Medina Smart Foods", about: "Palm-based coconut milk for homes and chefs", sector: "F&B", image: "medina", url: "https://wordpress-1594153-6243289.cloudwaysapps.com/" },
   { name: "AIA Takaful Agent", about: "Medical card, hibah and critical illness cover", sector: "Insurance", image: "aia", url: "https://takafulaianaqia.com/" },
   { name: "Breeze at Lake Ville", about: "Garden wedding venue in Ipoh", sector: "Events", image: "ipoh", url: "https://ipohgardenwedding.com/" },
+  { name: "Aliyah & Fadhli Wedding", about: "Digital wedding card with RSVPs sent to a live Data Studio dashboard", sector: "Events", image: "wedding", preview: true },
   { name: "CoverLah.my", about: "Zurich Takaful protection plans", sector: "Insurance", image: "coverlah", url: "https://coverlah.my/" },
   { name: "Carexera DISC", about: "Children's personality test kit", sector: "Retail", image: "carexera", url: "https://shop.carexera.com/" },
   { name: "Dream Automotive", about: "Mobile car wash and detailing, Kedah and Penang", sector: "Automotive", image: "dream", url: "https://dreamautomative.com/" },
