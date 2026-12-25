@@ -41,7 +41,7 @@ const marks: Record<string, React.ReactNode> = {
       <circle cx="5" cy="18.200" r="3.400" />
     </>
   ),
-  Analytics: (
+  GA4: (
     <>
       <rect x="16" y="1.500" width="6" height="21" rx="3" />
       <rect x="9" y="8.500" width="6" height="14" rx="3" opacity="0.700" />

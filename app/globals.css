@@ -164,9 +164,17 @@ h1 { font-size: var(--lg); line-height: 1.45; max-width: 16em; text-wrap: balanc
 .arc img { position: absolute; left: 13%; top: 10%; width: 49%; max-width: none; }
 .arc p { position: absolute; left: 12%; top: 63%; width: 11.5rem; color: var(--white); line-height: 1.6; }
 
-.tools ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.8rem; margin: 1.5rem 0 1.1rem; }
+.tools ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.8rem; margin: 1.5rem 0 0; }
 .tools li { display: flex; align-items: center; gap: 0.9rem; min-height: 4.1rem; padding: 0.5rem 1.1rem; color: var(--white); text-transform: uppercase; background: linear-gradient(120deg, rgb(243 236 234 / 0.1), rgb(243 236 234 / 0.035)); box-shadow: inset 0 1px 0 rgb(243 236 234 / 0.1); }
 .tools li svg { width: 1.6rem; height: 1.6rem; flex: none; color: #cf8590; }
+@media (min-width: 1151px) {
+  .tools { display: flex; flex-direction: column; }
+  .tools ul { flex: 1; }
+}
+.skills dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 1.4rem 2.5rem; margin: 1.5rem 0 0; }
+.skills dl > div { padding-top: 0.8rem; border-top: 1px solid var(--line); }
+.skills dt { color: var(--white); font-family: var(--font-label), sans-serif; text-transform: uppercase; }
+.skills dd { margin: 0.35rem 0 0; line-height: 1.55; }
 
 .jobs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 1.5rem; }
 .jobs article { display: flex; flex-direction: column; padding: 0 var(--pad); }

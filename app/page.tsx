@@ -137,9 +137,22 @@ export default function Home() {
                     </li>
                   ))}
                 </ul>
-                <p className="mono">&amp; {moreTools}</p>
               </section>
             </div>
+
+            <section className="skills">
+              <h2>
+                More skills and tools <Spark />
+              </h2>
+              <dl>
+                {moreTools.map((m) => (
+                  <div key={m.group}>
+                    <dt>{m.group}</dt>
+                    <dd>{m.items}</dd>
+                  </div>
+                ))}
+              </dl>
+            </section>
 
             <section id="experience">
               <h2>

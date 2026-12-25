@@ -145,8 +145,18 @@ export const steps = [
   { step: "Measure", text: "Tracking visits and leads, then improving." },
 ];
 
-export const tools = ["WordPress", "Next.js", "React Native", "Flutter", "Firebase", "Figma", "Google Ads", "Analytics"];
-export const moreTools = "TypeScript, React, Expo, Dart, Breakdance, Elementor, WooCommerce, PHP, Python, SQL, Apps Script, Vercel, Cloudways, Jest, Tag Manager, Meta and TikTok Ads, Claude, MCP, GitHub Copilot";
+export const tools = ["WordPress", "Next.js", "React Native", "Flutter", "Firebase", "Figma", "Google Ads", "GA4"];
+export const moreTools = [
+  { group: "Mobile", items: "Expo, Dart, Android Studio, Reanimated, Zustand, Riverpod, Bluetooth LE, Zoom SDK, Amazon Chime SDK" },
+  { group: "Web", items: "HTML, CSS, JavaScript, TypeScript, PHP, React, Three.js, Ant Design" },
+  { group: "CMS and shops", items: "Breakdance Pro, Elementor Pro, Advanced Custom Fields, WooCommerce, Billplz, Stripe, Yoast SEO" },
+  { group: "Backend", items: "Cloud Firestore, Firebase Authentication, App Check, WordPress REST API, Webhooks, SQL, Google Cloud Console" },
+  { group: "Data and ads", items: "Microsoft Clarity, Tag Manager, Data Studio (Looker Studio), Power BI, Google Sheets, Python, Meta Ads, TikTok Ads" },
+  { group: "Automation and AI", items: "Google Apps Script, MCP servers, Claude Code, ChatGPT, Gemini, GitHub Copilot" },
+  { group: "Testing", items: "Jest, React Native Testing Library, Firebase Emulator, ESLint, WCAG accessibility" },
+  { group: "Hosting", items: "Git, GitHub, Vercel, EAS Build, Cloudways, cPanel, Exabytes, Hostinger, Shinjiru, GoDaddy, DNS, SMTP" },
+  { group: "Design and hardware", items: "Canva Pro, Raspberry Pi, Arduino" },
+];
 
 export const experience = [
   {
