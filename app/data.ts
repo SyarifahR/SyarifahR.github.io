@@ -78,21 +78,21 @@ export type App = {
 
 export const apps: App[] = [
   {
+    name: "KitaDesk360",
+    stack: "React Native, Expo, TypeScript, Firebase, MCP, Jest",
+    about:
+      "One shared workspace for a sales team: calendar, tasks, team chat, KPIs, deals and expense claims, with roles and private items. Try it as the boss or as a sales executive, no account needed.",
+    images: ["kita-dashboard", "kita-kpis", "kita-week", "kita-deals", "kita-chat", "kita-claims", "kita-ask"],
+    web: "https://kitadesk360.norsyarifah.my",
+    android: true,
+  },
+  {
     name: "Planner",
     stack: "React Native, Expo, TypeScript",
     about:
       "A personal planner for tasks, appointments, habits, to-dos and money. It sends phone reminders, reads receipts from a photo and works offline with no account.",
     images: ["planner-today", "planner-calendar", "planner-money"],
     web: "https://planner.norsyarifah.my",
-    android: true,
-  },
-  {
-    name: "KitaDesk360",
-    stack: "React Native, Expo, Firebase",
-    about:
-      "A shared workspace for sales teams: calendar, appointments, meetings, tasks and dashboards, with roles, live updates and phone reminders. Try the demo team without an account.",
-    images: ["kita-home", "kita-calendar", "kita-team"],
-    web: "https://kitadesk360.norsyarifah.my",
     android: true,
   },
   {
@@ -146,7 +146,7 @@ export const steps = [
 ];
 
 export const tools = ["WordPress", "Next.js", "React Native", "Flutter", "Firebase", "Figma", "Google Ads", "Analytics"];
-export const moreTools = "TypeScript, React, Expo, Dart, Breakdance, Elementor, WooCommerce, PHP, Python, SQL, Apps Script, Vercel, Cloudways, Jest, Tag Manager, Meta and TikTok Ads, Claude, GitHub Copilot";
+export const moreTools = "TypeScript, React, Expo, Dart, Breakdance, Elementor, WooCommerce, PHP, Python, SQL, Apps Script, Vercel, Cloudways, Jest, Tag Manager, Meta and TikTok Ads, Claude, MCP, GitHub Copilot";
 
 export const experience = [
   {

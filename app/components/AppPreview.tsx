@@ -114,7 +114,7 @@ function AppLightbox({ app, onClose }: { app: App; onClose: () => void }) {
 
 export default function AppPreview({ app }: { app: App }) {
   const [open, setOpen] = useState(false);
-  const thumbs = app.cover ? [app.cover] : app.images;
+  const thumbs = app.cover ? [app.cover] : app.images.slice(0, 3);
   const show = () => {
     setOpen(true);
     trackPreview(app.name, "app");
