@@ -19,10 +19,10 @@ export type Project = {
 };
 
 export const websites: Project[] = [
+  { name: "BYOND Corporate", about: "Company registration, accounting and tax", sector: "Corporate", image: "byond", url: "https://byondcorp.my/" },
   { name: "Zahra MH Resources", about: "Mechanical and electrical contractor, Seremban", sector: "Contractor", image: "zahra", url: "https://zahramh.com.my/" },
   { name: "Klinik Al-Biruni", about: "General clinic in Sungai Petani", sector: "Healthcare", image: "albiruni", url: "https://klinikalbiruni.com/" },
   { name: "Klinik Pertama", about: "Clinic group in Kuala Lumpur", sector: "Healthcare", image: "pertama", url: "https://klinikpertama.my/" },
-  { name: "BYOND Corporate", about: "Company registration, accounting and tax", sector: "Corporate", image: "byond", url: "https://byondcorp.my/" },
   { name: "SKR Properties", about: "Homes for sale across Malaysia", sector: "Property", image: "skr", url: "https://skrproperties.my/" },
   { name: "Klinik Ivorymedic", about: "24-hour clinic in Kuantan", sector: "Healthcare", image: "ivorymedic", url: "https://klinikivorymedic.com/" },
   { name: "Rozlinah Othman", about: "Financial coach, with interactive calculators", sector: "Finance", image: "rozlinah", url: "https://rozlinah.com/" },
@@ -56,11 +56,11 @@ export const hongKong: Project[] = [
 ];
 
 export const featured = [
-  { name: "Mujahid's Car Rental", about: "Family car rental landing page", image: "mujahid-tall", url: "https://kl.mujahidcarrental.my/", tags: ["Landing page", "Automotive"] },
+  { name: "BYOND Corporate", about: "Company registration, accounting and tax", image: "byond-tall", url: "https://byondcorp.my/", tags: ["Website", "Corporate"] },
   { name: "MIC Home Appliances", about: "CUCKOO and MOVON catalogue", image: "cuckoo-tall", url: "https://cuckoodeal.com.my/", tags: ["Landing page", "Retail"] },
   { name: "Zahra Fire Safety", about: "Fire extinguisher supply and renewal", image: "pemadam-tall", url: "https://zahramh.com.my/pemadam-api-gads/", tags: ["Landing page", "Contractor"] },
   { name: "Al-Biruni Wound Clinic", about: "Wound treatment landing page", image: "wound-tall", url: "https://klinikalbiruni.com/wound-clinic/", tags: ["Landing page", "Healthcare"] },
-  { name: "D Riz Laundry", about: "Self and full-service laundry", image: "driz-tall", url: "https://drizlaundry.my/", tags: ["Landing page", "Services"] },
+  { name: "Mujahid's Car Rental", about: "Family car rental landing page", image: "mujahid-tall", url: "https://kl.mujahidcarrental.my/", tags: ["Landing page", "Automotive"] },
   { name: "Klinik Pertama", about: "Clinic group website", image: "pertama-tall", url: "https://klinikpertama.my/", tags: ["Website", "Healthcare"] },
 ];
 
