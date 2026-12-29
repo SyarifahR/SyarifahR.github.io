@@ -38,7 +38,7 @@ export const landingPages: Project[] = [
   { name: "Medina Smart Foods", about: "Palm-based coconut milk for homes and chefs", sector: "F&B", image: "medina", url: "https://wordpress-1594153-6243289.cloudwaysapps.com/" },
   { name: "AIA Takaful Agent", about: "Medical card, hibah and critical illness cover", sector: "Insurance", image: "aia", url: "https://takafulaianaqia.com/" },
   { name: "Breeze at Lake Ville", about: "Garden wedding venue in Ipoh", sector: "Events", image: "ipoh", url: "https://ipohgardenwedding.com/" },
-  { name: "Aliyah & Fadhli Wedding", about: "Digital wedding card with RSVPs sent to a live Data Studio dashboard", sector: "Events", image: "wedding", preview: true },
+  { name: "Digital Wedding Card", about: "Malay wedding invitation with RSVPs sent to a live Looker Studio dashboard", sector: "Events", image: "wedding", preview: true },
   { name: "CoverLah.my", about: "Zurich Takaful protection plans", sector: "Insurance", image: "coverlah", url: "https://coverlah.my/" },
   { name: "Carexera DISC", about: "Children's personality test kit", sector: "Retail", image: "carexera", url: "https://shop.carexera.com/" },
   { name: "Dream Automotive", about: "Mobile car wash and detailing, Kedah and Penang", sector: "Automotive", image: "dream", url: "https://dreamautomative.com/" },
@@ -71,6 +71,7 @@ export type App = {
   images: string[];
   cover?: string;
   web?: string;
+  study?: string;
   demo?: string;
   android?: boolean;
   note?: string;
@@ -79,18 +80,19 @@ export type App = {
 export const apps: App[] = [
   {
     name: "KitaDesk360",
-    stack: "React Native, Expo, TypeScript, Firebase, MCP, Jest",
+    stack: "React Native, Expo, TypeScript, Firebase, MCP",
     about:
-      "One shared workspace for a sales team: calendar, tasks, team chat, KPIs, deals and expense claims, with roles and private items. Try it as the boss or as a sales executive, no account needed.",
+      "One shared workspace for a sales team: calendar, tasks, team chat, announcements, KPIs, deals, clients and expense claims with receipt scanning. An Ask page and a read-only MCP server for AI assistants answer questions about the team. Try it as the boss or as a sales executive, no account needed.",
     images: ["kita-dashboard", "kita-kpis", "kita-week", "kita-deals", "kita-chat", "kita-claims", "kita-ask"],
     web: "https://kitadesk360.norsyarifah.my",
+    study: "/work/kitadesk360/",
     android: true,
   },
   {
     name: "Planner",
     stack: "React Native, Expo, TypeScript",
     about:
-      "A personal planner for tasks, appointments, habits, to-dos and money. It sends phone reminders, reads receipts from a photo and works offline with no account.",
+      "A personal planner for tasks, appointments, habits, to-dos and money. It sends phone reminders, reads receipts from a photo and works offline with no account. Covered by 229 automated tests.",
     images: ["planner-today", "planner-calendar", "planner-money"],
     web: "https://planner.norsyarifah.my",
     android: true,
@@ -147,35 +149,38 @@ export const steps = [
 
 export const tools = ["WordPress", "Next.js", "React Native", "Flutter", "Firebase", "Figma", "Google Ads", "GA4"];
 export const moreTools = [
-  { group: "Mobile", items: "Expo, Dart, Android Studio, Reanimated, Zustand, Riverpod, Bluetooth LE, Zoom SDK, Amazon Chime SDK" },
+  { group: "Mobile", items: "Expo, Expo Router, Dart, Android Studio, Android Emulator, Expo Go, EAS Build, Reanimated, Gesture Handler, Keyboard Controller, expo-notifications, Expo Push Service, Zustand, Riverpod, Bluetooth LE, Zoom SDK, Amazon Chime SDK" },
   { group: "Web", items: "HTML, CSS, JavaScript, TypeScript, PHP, React, Three.js, Ant Design" },
-  { group: "CMS and shops", items: "Breakdance Pro, Elementor Pro, Advanced Custom Fields, WooCommerce, Billplz, Stripe, Yoast SEO" },
-  { group: "Backend", items: "Cloud Firestore, Firebase Authentication, App Check, WordPress REST API, Webhooks, SQL, Google Cloud Console" },
-  { group: "Data and ads", items: "Microsoft Clarity, Tag Manager, Data Studio (Looker Studio), Power BI, Google Sheets, Python, Meta Ads, TikTok Ads" },
-  { group: "Automation and AI", items: "Google Apps Script, MCP servers, Claude Code, ChatGPT, Gemini, GitHub Copilot" },
-  { group: "Testing", items: "Jest, React Native Testing Library, Firebase Emulator, ESLint, WCAG accessibility" },
-  { group: "Hosting", items: "Git, GitHub, Vercel, EAS Build, Cloudways, cPanel, Exabytes, Hostinger, Shinjiru, GoDaddy, DNS, SMTP" },
+  { group: "WordPress", items: "Breakdance Pro, Elementor Pro, Advanced Custom Fields, Yoast SEO, WP-Optimize" },
+  { group: "E-commerce and payments", items: "WooCommerce, Billplz (FPX), Stripe (FPX)" },
+  { group: "Automation and integration", items: "Pabbly Connect, Webhooks, REST API, WordPress REST API, Google Apps Script, Google Sheets, Looker Studio (Google Data Studio), Google Cloud Console, Gmail SMTP" },
+  { group: "Backend and data", items: "Cloud Firestore, Firebase Authentication, App Check, SQL, Python, Power BI" },
+  { group: "AI", items: "Model Context Protocol (MCP) server development, zod, Claude Code, ChatGPT, Gemini, GitHub Copilot" },
+  { group: "Testing and quality", items: "Jest, React Native Testing Library, Firebase Emulator, flutter_test, ESLint, TypeScript strict mode, WCAG accessibility" },
+  { group: "Libraries and APIs", items: "date-fns, Tesseract.js (OCR), fl_chart, Open-Meteo API, WhatsApp click-to-chat" },
+  { group: "Marketing", items: "Meta Ads, TikTok Ads, Google Tag Manager (GTM), Microsoft Clarity, UTM tracking" },
+  { group: "Hosting and domains", items: "Git, GitHub, GitHub Releases, Vercel, Cloudways, cPanel, Exabytes, Hostinger, Shinjiru, GoDaddy, domain and DNS setup" },
   { group: "Design and hardware", items: "Canva Pro, Raspberry Pi, Arduino" },
 ];
 
 export const experience = [
   {
-    text: "Delivered 30+ websites and landing pages, plus lead automation that shares WhatsApp enquiries between sales staff and tracks which ad each one came from.",
+    when: "Mar 2025 - Present",
     company: "OptimyzeData Digital Marketing",
     role: "Web Developer & Digital Marketing (CRO)",
-    when: "Mar 2025 to now",
+    text: "Delivered 30+ websites and conversion-focused landing pages across healthcare, property, automotive, F&B, insurance and retail using WordPress, Breakdance Pro and custom HTML/CSS/JavaScript, including quotation forms and a product catalogue with cart and checkout. Built lead automation with Google Apps Script and Pabbly Connect webhooks (round-robin WhatsApp lead distribution, ad source attribution, SMTP email notifications). Manage domain, DNS and hosting on Cloudways and cPanel, set up GTM and GA4 tracking, and run Google, Meta and TikTok ads.",
   },
   {
-    text: "Built Flutter app prototypes with blood pressure monitoring and video calls, web app features in Next.js, and WordPress sites for Hong Kong and China.",
-    company: "Primary Priority Technology",
+    when: "Aug 2022 - Mar 2025",
+    company: "Primary Priority Technology (M) Sdn. Bhd.",
     role: "Programmer",
-    when: "Aug 2022 to Mar 2025",
+    text: "Developed Flutter mobile app prototypes, including an app that reads blood pressure monitors, with Zoom and Amazon Chime video calling. Built Next.js and ReactJS features such as a form builder and a 2.5D location tracker map, and delivered 4+ WordPress websites for clients in Hong Kong and China.",
   },
   {
-    text: "Led an IoT prototype that tracks temperature and humidity in real time with a Raspberry Pi, and presented it to clients.",
-    company: "Automated Design Xpress",
+    when: "Feb 2022 - Jul 2022",
+    company: "Automated Design Xpress Sdn. Bhd.",
     role: "Software Engineer",
-    when: "Feb 2022 to Jul 2022",
+    text: "Led an IoT prototype for real-time temperature and humidity monitoring with a DHT22 sensor and Raspberry Pi, presented it to clients, handed it over to the IT team, and supported the team with day-to-day technical tasks.",
   },
 ];
 

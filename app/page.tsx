@@ -162,9 +162,9 @@ export default function Home() {
                 {experience.map((j) => (
                   <article key={j.company}>
                     <p className="when">{j.when}</p>
-                    <p className="story">{j.text}</p>
                     <h3 className="mono">{j.company}</h3>
                     <p className="mono">{j.role}</p>
+                    <p className="story">{j.text}</p>
                   </article>
                 ))}
               </div>

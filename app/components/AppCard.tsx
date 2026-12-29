@@ -1,3 +1,4 @@
+import { asset } from "../asset";
 import type { App } from "../data";
 import AppPreview from "./AppPreview";
 import { Arrow } from "./Icons";
@@ -15,6 +16,11 @@ export default function AppCard({ app }: { app: App }) {
         {app.web && (
           <a className="more" href={app.web} aria-label={`Open the ${app.name} web app`} {...external}>
             Live demo <Arrow />
+          </a>
+        )}
+        {app.study && (
+          <a className="more" href={asset(app.study)} aria-label={`Read the ${app.name} case study`}>
+            Case study <Arrow />
           </a>
         )}
         {app.demo && (
