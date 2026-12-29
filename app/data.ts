@@ -159,7 +159,7 @@ export const moreTools = [
   { group: "Testing and quality", items: "Jest, React Native Testing Library, Firebase Emulator, flutter_test, ESLint, TypeScript strict mode, WCAG accessibility" },
   { group: "Libraries and APIs", items: "date-fns, Tesseract.js (OCR), fl_chart, Open-Meteo API, WhatsApp click-to-chat" },
   { group: "Marketing", items: "Meta Ads, TikTok Ads, Google Tag Manager (GTM), Microsoft Clarity, UTM tracking" },
-  { group: "Hosting and domains", items: "Git, GitHub, GitHub Releases, Vercel, Cloudways, cPanel, Exabytes, Hostinger, Shinjiru, GoDaddy, domain and DNS setup" },
+  { group: "Hosting and domains", items: "Git, GitHub, GitHub Actions (CI/CD), GitHub Releases, Vercel, Cloudways, cPanel, Exabytes, Hostinger, Shinjiru, GoDaddy, domain and DNS setup" },
   { group: "Design and hardware", items: "Canva Pro, Raspberry Pi, Arduino" },
 ];
 

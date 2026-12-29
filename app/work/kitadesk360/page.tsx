@@ -126,6 +126,13 @@ export default function KitaDesk360() {
               <p>I fixed all nine before release, and the tests now guard against them coming back.</p>
             </section>
 
+            <section className="policy">
+              <h2>Checked on every push</h2>
+              <p>
+                GitHub Actions runs the app tests, ESLint and TypeScript checks on every push to the main branch. Vercel deploys the web app automatically from the same branch.
+              </p>
+            </section>
+
             <section>
               <h2>
                 Quality in numbers <Spark />
